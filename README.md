@@ -1,5 +1,7 @@
 # Offgrid
 
+## URL: https://offgrid-ashy.vercel.app/
+
 A solar system sizer for homes, shops, schools and clinics without reliable grid power.
 
 List what you need to run (there are presets for lights, fans, fridges, pumps, sewing machines, vaccine refrigerators and more), choose your location, and Offgrid returns the number of panels, battery capacity, inverter size, system voltage and charge controller rating, designed around the darkest month of the year.
